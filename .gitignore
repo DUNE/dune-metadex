@@ -1,0 +1,7 @@
+# OpenSpec local output
+openspec/.cache/
+# OpenCode project-local config (personal model pins; copy from opencode.json.example)
+/opencode.json
+/opencode.jsonc
+.opencode/opencode.json
+.opencode/opencode.jsonc
